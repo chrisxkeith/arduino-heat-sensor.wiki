@@ -12,6 +12,10 @@ File > Preferences > Additional Board Manager URL
 
 https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json 
 
+## Currently fails with:
+
+![image](https://user-images.githubusercontent.com/3921494/188248260-779db56b-3126-432c-8aa4-a30d84de544a.png)
+
 ### Pick board
 
 Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apollo3 > Install > *[give it a while]* > Close
