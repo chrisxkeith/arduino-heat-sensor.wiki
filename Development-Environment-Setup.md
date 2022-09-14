@@ -12,10 +12,6 @@ File > Preferences > Additional Board Manager URL
 
 https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json 
 
-## Currently fails with:
-
-![image](https://user-images.githubusercontent.com/3921494/188248260-779db56b-3126-432c-8aa4-a30d84de544a.png)
-
 ### Pick board
 
 Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apollo3 > Install > *[give it a while]* > Close
@@ -23,3 +19,9 @@ Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apo
 Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis
 
 https://github.com/olikraus/u8g2/wiki/u8g2install
+
+## If you get this error, check your network. I hit this when using a wireless mesh. It went away when I hardwired my internet connection.
+
+![image](https://user-images.githubusercontent.com/3921494/188248260-779db56b-3126-432c-8aa4-a30d84de544a.png)
+
+
