@@ -20,9 +20,3 @@ https://github.com/olikraus/u8g2/wiki/u8g2install
 
 https://github.com/sparkfun/SparkFun_GridEYE_Arduino_Library
 
-***
-### If you get this error, check your network. I hit this when using a wireless mesh. It went away when I hardwired my internet connection.
-
-![image](https://user-images.githubusercontent.com/3921494/188248260-779db56b-3126-432c-8aa4-a30d84de544a.png)
-
-
