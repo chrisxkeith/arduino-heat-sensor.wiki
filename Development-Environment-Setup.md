@@ -20,3 +20,4 @@ https://github.com/olikraus/u8g2/wiki/u8g2install v2.32.15
 
 https://github.com/sparkfun/SparkFun_GridEYE_Arduino_Library v1.0.0
 
+Buzzer example : https://www.sparkfun.com/news/2786
