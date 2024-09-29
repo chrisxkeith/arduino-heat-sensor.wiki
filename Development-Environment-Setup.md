@@ -1,8 +1,7 @@
 git clone https://github.com/chrisxkeith/arduino-heat-sensor.git
 
-https://www.arduino.cc/en/software
 
-![image](https://user-images.githubusercontent.com/3921494/187796716-bcacebe7-614e-46ac-bf2a-a8cb21d1f83d.png)
+Microsoft Store > Arduino
 
 ### Add board definition
 
@@ -14,7 +13,7 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
 
 Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apollo3 > Install > *[give it a while]* > Close
 
-Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis
+Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nano, or whichever)
 
 https://github.com/olikraus/u8g2/wiki/u8g2install v2.32.15
 
