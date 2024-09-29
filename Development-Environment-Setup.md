@@ -15,6 +15,12 @@ Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apo
 
 Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nano, or whichever)
 
-https://github.com/olikraus/u8g2/wiki/u8g2install v2.32.15
+### Install libraries
 
-https://github.com/sparkfun/SparkFun_GridEYE_Arduino_Library v1.0.0
+Sketch > Include Library > Manage Libraries... > *[give it a minute]* > *type into search bar*
+
+u8g2 : https://github.com/olikraus/u8g2/wiki/u8g2install v2.32.15
+
+GridEYE : https://github.com/sparkfun/SparkFun_GridEYE_Arduino_Library v1.0.0
+
+Qwiic_OLED : ...
