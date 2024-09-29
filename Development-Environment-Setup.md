@@ -1,6 +1,5 @@
 git clone https://github.com/chrisxkeith/arduino-heat-sensor.git
 
-
 Microsoft Store > Arduino
 
 ### Add board definition
