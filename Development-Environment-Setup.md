@@ -14,6 +14,12 @@ Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apo
 
 Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nano, or whichever)
 
+### Pick port
+
+Tools > Port > [Pick live port]
+
+*How on Linux Mint?*
+
 ### Install libraries
 
 Sketch > Include Library > Manage Libraries... > *[give it a minute]* > *type into search bar*
