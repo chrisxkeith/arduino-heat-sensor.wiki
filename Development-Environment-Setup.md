@@ -18,7 +18,7 @@ Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nan
 
 Tools > Port > [Pick live port]
 
-*How on Linux Mint?*
+On Linux, disable BRLTTY : [https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/](https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/)
 
 ### Install libraries
 
