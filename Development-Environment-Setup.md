@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
 
 Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apollo3 > Install > *[give it a while]* > Close
 
-Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nano, or whichever)
+Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or ... Artemis Nano, or whichever)
 
 ### Pick port
 
