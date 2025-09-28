@@ -16,9 +16,11 @@ Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or Nan
 
 ### Pick port
 
+On Linux, disable BRLTTY : [https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/](https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/)
+
 Tools > Port > [Pick live port]
 
-On Linux, disable BRLTTY : [https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/](https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/)
+_Verify by plugging the USB cable and bringing up the Serial Monitor._
 
 ### Install libraries
 
