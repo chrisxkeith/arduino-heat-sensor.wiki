@@ -14,14 +14,6 @@ Tools > Board: [whatever] > Boards Manager > *[give it a minute]* > Sparkfun Apo
 
 Tools > Board: [whatever] > Sparkfun Apollo3 > Sparkfun Redboard Artemis (or ... Artemis Nano, or whichever)
 
-### Pick port
-
-On Linux, disable BRLTTY : [https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/](https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/)
-
-Tools > Port > [Pick live port]
-
-_Verify by plugging the USB cable and bringing up the Serial Monitor._
-
 ### Install libraries
 
 Sketch > Include Library > Manage Libraries... > *[give it a minute]* > *type into search bar*
@@ -33,3 +25,11 @@ GridEYE : https://github.com/sparkfun/SparkFun_GridEYE_Arduino_Library v1.0.0
 Qwiic OLED : ...
 
 Sparkfun OpenLog
+
+### Pick port
+
+On Linux, disable BRLTTY : [https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/](https://www.reddit.com/r/pop_os/comments/uf54bi/how_to_remove_or_disable_brltty/)
+
+Tools > Port > [Pick live port]
+
+_Verify by plugging the USB cable and bringing up the Serial Monitor._
